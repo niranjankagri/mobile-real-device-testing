@@ -32,13 +32,13 @@
         <dependency>
             <groupId>org.seleniumhq.selenium</groupId>
             <artifactId>selenium-java</artifactId>
-            <version>4.54.0</version>
+            <version>4.55.0</version>
         </dependency>
         <!-- Appium's Java client: IOSDriver and XCUITest options for the native app suite -->
         <dependency>
             <groupId>io.appium</groupId>
             <artifactId>java-client</artifactId>
-            <version>11.0.0</version>
+            <version>11.1.0</version>
         </dependency>
         <!-- Starts and stops the BrowserStack Local tunnel, so real devices can reach PocketShop on this machine -->
         <dependency>
@@ -49,7 +49,7 @@
         <dependency>
             <groupId>org.testng</groupId>
             <artifactId>testng</artifactId>
-            <version>7.12.0</version>
+            <version>7.13.0</version>
         </dependency>
         <dependency>
             <groupId>org.slf4j</groupId>
